@@ -1,0 +1,18 @@
+---
+layout: default
+title: Change
+summary: An investor’s mindset for engineers during rapid change
+permalink: /writing/change/
+show_name: true
+---
+<main>
+  <article class="post">
+    <h1>Change</h1>
+    <p>This post is now a series, Operating in change:</p>
+    <ul>
+      {% assign parts = site.posts | where: "series", "Operating in change" | sort: "part" %}
+      {% for post in parts %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </article>
+</main>

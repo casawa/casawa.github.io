@@ -3,9 +3,13 @@ layout: default
 ---
 <main>
   <article class="post">
-    <div class="meta">{% if page.date_label %}{{ page.date_label }}{% else %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}</div>
+    <div class="meta">{% if page.series %}{{ page.series }}, {{ page.part }} of {{ site.posts | where: "series", page.series | size }} · {% endif %}{% if page.date_label %}{{ page.date_label }}{% else %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}</div>
     <h1>{{ page.title }}</h1>
     {{ content }}
+    {% if page.series %}
+    {% assign parts = site.posts | where: "series", page.series | sort: "part" %}
+    <p class="series-nav">{% for other in parts %}{% assign before = page.part | minus: 1 %}{% assign after = page.part | plus: 1 %}{% if other.part == before %}Previous: <a href="{{ other.url | relative_url }}">{{ other.title }}</a><br>{% endif %}{% if other.part == after %}Next: <a href="{{ other.url | relative_url }}">{{ other.title }}</a>{% endif %}{% endfor %}</p>
+    {% endif %}
     <a class="back" href="{{ '/' | relative_url }}#writing">Back to all writing</a>
   </article>
 </main>

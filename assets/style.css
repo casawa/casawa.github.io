@@ -80,3 +80,6 @@ footer .updated { font-family:var(--ui); font-size:13px; color:var(--muted); mar
 .post .footnotes p { margin:0; }
 .figure { margin:8px auto 32px; max-width:420px; }
 .figure svg { display:block; width:100%; height:auto; font:14px var(--ui); fill:var(--muted); }
+
+.post p.note-top { font-style:italic; font-size:17px; color:var(--muted); border-bottom:1px solid var(--line); padding-bottom:20px; }
+.post p.series-nav { margin:32px 0 0; }
