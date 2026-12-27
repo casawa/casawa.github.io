@@ -51,6 +51,7 @@ details[open] > summary::after { content:"−"; }
 
 footer { margin-top:72px; border-top:3px solid var(--ink); }
 footer h2 { margin:28px 0 12px; }
+footer .updated { font-family:var(--ui); font-size:13px; color:var(--muted); margin:32px 0 0; }
 
 .post { margin-top:72px; }
 .post .meta { font-size:14px; color:var(--muted); }
