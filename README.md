@@ -11,7 +11,7 @@ Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`:
     ---
     Write the post here in plain text (Markdown).
 
-It appears under "Writing and talks", newest first. A file dated in the future stays hidden until that date and the next rebuild.
+It appears under "Writing and talks", newest first. To show a looser date such as "Summer 2025", add `date_label: Summer 2025` under the title. A file dated in the future stays hidden until that date and the next rebuild.
 
 ## Change other things
 - Words on the home page: `index.html`

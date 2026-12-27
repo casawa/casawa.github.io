@@ -69,3 +69,14 @@ footer .updated { font-family:var(--ui); font-size:13px; color:var(--muted); mar
   .page { padding:24px 20px 56px; }
   .post blockquote p { font-size:28px; }
 }
+
+.post ul { margin:0 0 24px; padding-left:22px; }
+.post li { margin:0 0 10px; }
+.post li ul { margin:10px 0 0; }
+.post h2 { line-height:1.5; }
+.post sup { line-height:0; font-size:.7em; }
+.footnotes { border-top:1px solid var(--line); margin-top:48px; padding-top:8px; }
+.post .footnotes li, .post .footnotes p { font-size:15px; line-height:1.55; }
+.post .footnotes p { margin:0; }
+.figure { margin:8px auto 32px; max-width:420px; }
+.figure svg { display:block; width:100%; height:auto; font:14px var(--ui); fill:var(--muted); }
