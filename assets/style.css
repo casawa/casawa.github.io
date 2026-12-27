@@ -1,5 +1,5 @@
 :root { --ink:#111; --soft:#333; --muted:#666; --line:#ddd; --accent:#b81f0a;
-  --display:'Instrument Serif', Georgia, serif; --body:'Source Serif 4', Georgia, serif; --ui:'Geist', system-ui, sans-serif; }
+  --display:'Newsreader', Georgia, serif; --body:'Source Serif 4', Georgia, serif; --ui:'Geist', system-ui, sans-serif; }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
 body { margin:0; background:#fff; color:var(--ink); font-family:var(--ui); }
@@ -14,7 +14,7 @@ a:hover { color:var(--accent); }
 .top .name { font-weight:500; }
 
 h1 { font-family:var(--display); font-weight:400; }
-.hello { font-size:clamp(36px,5vw,48px); line-height:1.05; margin:56px 0 28px; }
+.hello { font-size:clamp(32px,4.6vw,44px); line-height:1.05; margin:56px 0 28px; }
 .hello em { color:var(--accent); }
 .intro { display:flex; flex-wrap:wrap; gap:32px; align-items:center; }
 .intro img { width:150px; height:247px; object-fit:cover; border-radius:4px; display:block; }
