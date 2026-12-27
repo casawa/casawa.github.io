@@ -1,0 +1,11 @@
+title: Chaitanya Asawa
+description: I’m a software engineer. I currently lead engineering for clinical decision support at Abridge.
+# The free GitHub Pages address. If you add your own domain, change this line.
+url: https://casawa.github.io
+baseurl: ""
+permalink: /writing/:title/
+timezone: America/Los_Angeles
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

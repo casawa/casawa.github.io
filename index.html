@@ -1,9 +1,62 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title> My awesome webpage </title>
-  </head>
-  <body>
-    <h1> sup </h1>
-  </body>
-</html>
+---
+layout: default
+---
+<main>
+  <h1 class="hello">Hi, I’m Chaitanya <em>Asawa</em></h1>
+  <div class="intro">
+    <img src="{{ '/assets/chai.jpg' | relative_url }}" width="150" height="247" alt="Chaitanya smiling outdoors">
+    <p>I’m a software engineer. I currently lead engineering for clinical decision support at <a href="https://ai.engineer/speakers/chaitanya-asawa">Abridge</a>.</p>
+  </div>
+
+  <section id="story" class="story" aria-label="Story">
+    <details name="story" open>
+      <summary>Now: Abridge</summary>
+      <p>Our team works on tools that draw on the patient record, medical literature and the visit conversation to help clinicians with decisions as well as proactively prepare them.</p>
+      <p>I’ve helped lead the transformation for Abridge’s core product from a clinical scribe to a clinical intelligence copilot from both a product &amp; technical vision. Along the way, I’ve helped the company be more AI-native, represent the company and help recruit for a wide variety of roles, and much more.</p>
+    </details>
+    <details name="story">
+      <summary>Glean</summary>
+      <p>I was a founding engineer at Glean and was there for more than six years, while the company grew from about 10 people to over 1,000 &amp; worked with the largest enterprises on the planet. Early on I did a bit of everything, from working on all parts of the stack as well as company-building activities such as onboarding, interviewing and performance management.</p>
+      <p>Later, as ChatGPT came along, I was a key force in the paradigm shift from an enterprise search product to an enterprise assistant. I helped shape the product priorities and technical architecture while closely following industry trends, and built multiple high-performing engineering teams working on the Glean Assistant.</p>
+      <p>I’m extremely grateful to the many people I learned from, as they have significantly helped me become the engineer I am today.</p>
+    </details>
+    <details name="story">
+      <summary>Before that</summary>
+      <p>At Vicarious I built high-performance grasping for robotic applications and long-term AI research. At Stanford I earned a bachelor’s and master’s in computer science, helped start a <a href="https://shift.stanford.edu/healthai/2017/index.html">seminar on AI in healthcare</a>, was a TA for Stanford’s Deep Learning for Computer Vision course, ran various educational side activities such as Stanford ProCo, Splash, and more.</p>
+    </details>
+  </section>
+
+  <h2>Adventures</h2>
+  <p>The summer I graduated from college, I worked at the Quality Council of India, consulting on government initiatives such as highways and sanitation.</p>
+  <details class="hackathons">
+    <summary>Some college hackathons</summary>
+    <ul>
+      <li><b>Recon</b> (TreeHacks 2016): with Marcus Gomez, Andrew Chen and Noa Glaser, drones that took voice commands and searched for objects. It won Most Technically Challenging. <a href="https://www.youtube.com/watch?v=c7Lex-9TYiU">Watch the video</a> or read the <a href="https://stanforddaily.com/2016/02/16/try-try-again-trials-of-the-most-technically-challenging-team-at-treehacks/">Stanford Daily story</a>.</li>
+      <li><b><a href="https://devpost.com/software/autonomous-jumper">Autonomous Jumper</a></b> (TreeHacks 2018): with Andrew Chen, a small ground drone that used vision to jump obstacles. It won Best Machine Learning Hack.</li>
+      <li><b><a href="https://devpost.com/software/deeppad">DeePAD</a></b> (health++ 2017): a solo project using accelerometer data to predict peripheral artery disease. It won the Vasctrac data hack.</li>
+    </ul>
+  </details>
+  <p>Off the clock: basketball, social deduction board games, and an unverified claim that I can beatbox.</p>
+
+  <h2 id="writing">Writing and talks</h2>
+  <p>Notes on what I’m building and learning.</p>
+  <ul class="entries">
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">
+      <span class="when">{{ post.date | date: "%b %Y" }}</span>
+      <span class="what"><span class="title">{{ post.title }}</span>{% if post.summary %}<span class="note">{{ post.summary }}</span>{% endif %}</span>
+    </a></li>
+    {% endfor %}
+    {% for talk in site.data.talks %}
+    <li><a href="{{ talk.link }}">
+      <span class="when">{{ talk.year }}</span>
+      <span class="what"><span class="title">{{ talk.title }}</span><span class="note">{{ talk.note }}</span></span>
+    </a></li>
+    {% endfor %}
+  </ul>
+</main>
+
+<footer>
+  <h2>Say hello</h2>
+  <p>If you’d like to talk, you can find me on <a href="https://www.linkedin.com/in/casawa/">LinkedIn</a>, <a href="https://x.com/c_asawa">X</a> or <a href="https://github.com/casawa">GitHub</a>.</p>
+</footer>
