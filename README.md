@@ -1,6 +1,6 @@
 # Personal website
 
-Plain files. GitHub Pages builds them (with Jekyll) every time the `main` branch changes.
+Plain files. GitHub Pages builds them (with Jekyll) every time the `master` branch changes.
 
 ## Add a post
 Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`:
