@@ -2,6 +2,8 @@
 
 Plain files. GitHub Pages builds them (with Jekyll) every time the `master` branch changes.
 
+Site updates are committed straight to `master`, with no pull request.
+
 ## Add a post
 Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`:
 
